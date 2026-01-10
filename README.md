@@ -13,23 +13,12 @@
   <img width="850" src="https://github-readme-activity-graph.vercel.app/graph?username=Drop0827&theme=github-compact&hide_border=true&area=true">
 </p>
 
----
-
-<!-- 4. 【核心统计卡片】更换为高可用镜像节点 -->
-<p align="center">
-  <!-- 综合统计：改用更稳的子域名节点，并启用 react 主题 -->
-  <img height="180" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=Drop0827&show_icons=true&theme=react&hide_border=true" />
-  &nbsp;&nbsp;
-  <!-- 连续打卡：改用专用备用节点 -->
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Drop0827&theme=react&hide_border=true" />
-</p>
-
 <!-- 语言占比：改用不同的镜像链路 -->
 <p align="center">
   <img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Drop0827&layout=compact&theme=react&hide_border=true" />
 </p>
 
----
+
 
 <!-- 5. 技术栈 -->
 <p align="center">
