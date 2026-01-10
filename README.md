@@ -1,55 +1,78 @@
-<!-- https://github.com/kyechan99/capsule-render -->
- <!--页面顶部-->
+<!-- 页面顶部：动态横幅 -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=300&&section=header&text=HI%20THERE!&fontSize=90&fontAlign=50&fontAlignY=30&desc=I%20am%20Drop0827!&descAlign=50&descSize=30&descAlignY=60&animation=twinkling">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=300&&section=header&text=HI%20THERE!&fontSize=90&fontAlign=50&fontAlignY=30&desc=I%20am%20Drop0827!&descAlign=50&descSize=30&descAlignY=60&animation=twinkling">
 </p>
 
-<!-- https://github.com/DenverCoder1/readme-typing-svg -->
- <!-- 打字机-->
+<!-- 打字机效果 -->
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=25&pause=1000&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub+profile+page!;I+am+super+obsessed+with+programming!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=25&pause=1000&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub+profile+page!;I+am+super+obsessed+with+programming!;Always+learning+and+creating...;Life+is+short%2C+we+need+Python(and+C%2B%2B)!" />
+</p>
+
+---
+
+### 💫 关于我 / About Me
+
+<table align="center">
+  <tr>
+    <td valign="top" width="50%">
+      <ul>
+        <li>🔭 <b>目前关注：</b> 算法、全栈开发与嵌入式研究</li>
+        <li>🌱 <b>正在学习：</b> 深度学习 (Deep Learning) 与 架构设计</li>
+        <li>💬 <b>交流技术：</b> C++/C#, Java, Python 以及各种奇怪的 Bug 修复</li>
+        <li>⚡ <b>座右铭：</b> Stay hungry, stay foolish.</li>
+      </ul>
+    </td>
+    <td valign="top" width="50%">
+      <img align="right" src="https://github-readme-stats.vercel.app/api?username=Drop0827&show_icons=true&theme=transparent&hide_border=true&display_format=v2" alt="Drop0827's Stats" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠 技能栈 / Tech Stack
+
+<div align="center">
+
+**Languages**
+<br>
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,matlab&theme=light" />
+
+**Web & Tools**
+<br>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,md,git,visualstudio,vscode&theme=light" />
+
+</div>
+
+---
+
+### 📊 活动统计 / Statistics
+
+<p align="center">
+  <!-- 连续打卡统计 -->
+  <img width="48%" src="https://streak-stats.demolab.com?user=Drop0827&theme=transparent&date_format=%5BY.%5Dn.j&hide_border=true" />
+  <!-- 语言占比统计 -->
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Drop0827&layout=compact&theme=transparent&hide_border=true" />
 </p>
 
 <p align="center">
-<!-- https://github.com/anuraghazra/github-readme-stats -->
-<!--  GitHub 数据概览 -->
-
-  <!-- 打字机
-  <img align="center" width="400" src="https://github-readme-stats.vercel.app/api?username=Drop0827&theme=transparent&include_all_commits=true&show_icons=true&hide_border=true" />
- 
-https://github.com/DenverCoder1/github-readme-streak-stats
-  
-  -->
-
-<!--连续贡献数据记录 -->
-<img align="center" width="400" src="https://streak-stats.demolab.com?user=Drop0827&theme=transparent&date_format=%5BY.%5Dn.j&hide_border=true" />
-<br/>
-
-<!-- https://github.com/Ashutosh00710/github-readme-activity-graph -->
- <!--贡献图-->
-<img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=Drop0827&theme=github-compact&hide_border=true&area=true">
-
-
-
-<!-- https://github.com/tandpfun/skill-icons -->
-<!--技术栈图标展示-->
-<img align="center" src="https://skillicons.dev/icons?i=py,c,cpp,cs,java,html,css,js,ts,md,matlab&theme=light" />
+  <!-- 贡献贡献热力图 -->
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Drop0827&theme=github-compact&hide_border=true&area=true">
 </p>
 
-<!-- https://github.com/badges/shields -->
-<!--小徽章-->
+---
+
+### 🤝 社交与联系 / Connect with me
+
 <p align="center">
-<a href="https://github.com/Drop0827"><img src="https://img.shields.io/badge/GitHub-Drop0827-blue?logo=github" /></a>
-<a href="https://blog.csdn.net/tttttxxxxxs?spm=1010.2135.3001.5421"><img src="https://img.shields.io/badge/CSDN-Drop_0827-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAB+FBMVEUAAABqMy7wroeAUEvuso1vOTNwOzbxt5WKYFyniYm/qKLe3s1sNTBsNjGQVkhvODR6Rj7ip4XutZOCU07wtpXxupnst5eKXFmJXlrwu5qKbWryv6Hzx62gfXuwiYb44tNvODNWNSuKUUbwr4iKUkXwsImCVUZ3Qjt5UkN3QjvwsYtGLSfws454SERyPzp4RD/ws4/ws49xPzvvtI/xtJBPODJ7S0Z7SkXWnIFiTkbVnIGCU0/ps5TxvaDwvqGSaWWSaGiOaGSTb2uPamXzx7HxyrCjhHrwrYVqMi3wrITuq4RrMy63eF9jPS/Cg2fupoLqqIHopoDfn3rXlnXAfmSwcluNWkfioHzmkXrihXXccW2zdFypbFehZlKFWUVzSTlwSTh7QThuNS9VMyjto4HlpH7ionzjh3bXmXXOkG/Mi22tb1l/UUB9TT15TDxtRzZcNytZNypRMCVPLiTrnn/cnXnZm3fZmHbhgXTddG7IiGvMgGrPY2S2gGK+e2K1dl7CXV6uel28WlqocFika1WnalWdbFOaYk6dYE6SYUySVkaQVUaIVkSCV0OHVEOJTkF4UD2CRTxmQTJaLCZXKyVNKyJJJR9EIx0+IRrTknLffXLabWzZbGzFi2u5emGucFqicVeXaFCSXUp1STpdOy1hNyxdMilXMCfoEl0hAAAAR3RSTlMA/vqLn+7meVAWDgX59/X13LSGgoF7c2hdVlJQLSklEff18/Ly7+zs5ubi4djX1szHxMG5uLSjnZaJhn1pXldEPT05Ny4nGbaUVn8AAAIPSURBVDjLvdNFlxpBEMDxBgLsknX3jbu7e1I1wzC4OyzusO7u7nFPvmYGwr4HWZJc8vI71at/H/rQTf65g3/pReclTX/qj0rKL175fW4ViBCRd0HQWjC/uFGCWaU3i/f3hyLMIXq873alKJVma3oqL8rvTw7Ns+qeALOCuMIEetTsvPBpbpdUsBSk0SMjdGag2ApJzgEBC4qxJdtQJtJDNtuYAjSCvfpMfKeMUslkOp3MoQTwxNLTup4uuyVuSfcqPoTeUfbIicN2JqoDsEW1p9zh6CowIeDXEXIfaMNasHtr+fb1nWXG7fEmGXvT2e2ZlCq4ZqChmVwC46Ar+DYe2dndjAzHk6nEsGx7d+NTPNDvGvTBVXKGMo3ie3/K8n3jm0WT6PK7NTNbm1/Nya4QjvbBOXIZjOPoVK4vmq1mzdwSUKtzGq2VWYwpnTjug2vkAdADiFa12z45EZZ5AVRfwhOTnxPdVsQBit9MiJivkqJ0Vv0x5vig1FOU3jPtcEz7Z7mlil9LOC33TiOiUwEAL139rEvNDQontzpZ95z8VI2IC8BRar16rSI9LXCrarKnWIhogTwWRGHOo2jgoRnA4Ms0ymgA0CKvgeS4y5sC6DAZ5UB19PbJAaZ4ApKn/gjNnXj1xmR63ct1+lg9+UVbJXDknZ1y4FS2Ffgytcch62hN4f/T3lhzgFPV2E7+qx9xsqq+PsbsOwAAAABJRU5ErkJggg==" /></a>
-<a href="https://space.bilibili.com/171281410"><img src="https://img.shields.io/badge/BiliBili-丶漏电小鲨鱼-pink?logo=bilibili" /></a>
-<img src="https://img.shields.io/badge/QQ-2720751424-green?logo=tencentqq" />
- 
-<!-- https://github.com/antonkomarev/github-profile-views-counter -->
-<img src="https://komarev.com/ghpvc/?username=Xiaokang2022&abbreviated=true&color=yellow" />
+<a href="https://github.com/Drop0827"><img src="https://img.shields.io/badge/GitHub-Drop0827-blue?style=flat-square&logo=github" /></a>
+<a href="https://blog.csdn.net/tttttxxxxxs"><img src="https://img.shields.io/badge/CSDN-Drop_0827-red?style=flat-square&logo=c&logoColor=white" /></a>
+<a href="https://space.bilibili.com/171281410"><img src="https://img.shields.io/badge/BiliBili-漏电小鲨鱼-pink?style=flat-square&logo=bilibili" /></a>
+<img src="https://img.shields.io/badge/QQ-2720751424-green?style=flat-square&logo=tencentqq" />
+<img src="https://komarev.com/ghpvc/?username=Drop0827&abbreviated=true&color=yellow&style=flat-square&label=VIEWS" />
 </p>
 
-<!-- https://github.com/kyechan99/capsule-render -->
- <!--页面底部-->
+<!-- 页面底部 -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=300&&section=footer&text=THE%20END!&fontSize=90&fontAlign=50&fontAlignY=70&desc=Hope%20your%20program%20is%20bug-free!&descAlign=50&descSize=30&descAlignY=40&animation=twinkling">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&&section=footer&text=THE%20END!&fontSize=70&fontAlign=50&fontAlignY=70&desc=Hope%20your%20program%20is%20bug-free!&descAlign=50&descSize=20&descAlignY=40&animation=twinkling">
 </p>
