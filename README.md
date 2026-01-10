@@ -1,63 +1,43 @@
 <!-- 页面顶部：动态横幅 -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=300&&section=header&text=HI%20THERE!&fontSize=90&fontAlign=50&fontAlignY=30&desc=I%20am%20Drop0827!&descAlign=50&descSize=30&descAlignY=60&animation=twinkling">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=260&section=header&text=HI%20THERE!&fontSize=80&fontAlign=50&fontAlignY=30&desc=I%20am%20Drop0827!&descAlign=50&descSize=25&descAlignY=60&animation=twinkling">
 </p>
 
 <!-- 打字机效果 -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=25&pause=1000&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub+profile+page!;I+am+super+obsessed+with+programming!;Always+learning+and+creating...;Life+is+short%2C+we+need+Python(and+C%2B%2B)!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=24&pause=1000&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub+profile+page!;I+am+super+obsessed+with+programming!;Always+learning+and+creating...;Life+is+short%2C+we+need+Python!" />
 </p>
 
 ---
 
-### 💫 关于我 / About Me
-
-<table align="center">
-  <tr>
-    <td valign="top" width="50%">
-      <ul>
-        <li>🔭 <b>目前关注：</b> 算法、全栈开发与嵌入式研究</li>
-        <li>🌱 <b>正在学习：</b> 深度学习 (Deep Learning) 与 架构设计</li>
-        <li>💬 <b>交流技术：</b> C++/C#, Java, Python 以及各种奇怪的 Bug 修复</li>
-        <li>⚡ <b>座右铭：</b> Stay hungry, stay foolish.</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%">
-      <img align="right" src="https://github-readme-stats.vercel.app/api?username=Drop0827&show_icons=true&theme=transparent&hide_border=true&display_format=v2" alt="Drop0827's Stats" />
-    </td>
-  </tr>
-</table>
-
----
-
-### 🛠 技能栈 / Tech Stack
-
-<div align="center">
-
-**Languages**
-<br>
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,matlab&theme=light" />
-
-**Web & Tools**
-<br>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,md,git,visualstudio,vscode&theme=light" />
-
-</div>
-
----
-
-### 📊 活动统计 / Statistics
+### 📊 核心数据统计 / GitHub Stats
 
 <p align="center">
-  <!-- 连续打卡统计 -->
-  <img width="48%" src="https://streak-stats.demolab.com?user=Drop0827&theme=transparent&date_format=%5BY.%5Dn.j&hide_border=true" />
-  <!-- 语言占比统计 -->
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Drop0827&layout=compact&theme=transparent&hide_border=true" />
+  <!-- GitHub 综合统计卡片 -->
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Drop0827&show_icons=true&theme=react&hide_border=true&cache_seconds=1800" />
+  <!-- 连续贡献统计卡片 -->
+  <img height="180em" src="https://streak-stats.demolab.com?user=Drop0827&theme=react&hide_border=true&cache_seconds=1800" />
 </p>
 
 <p align="center">
-  <!-- 贡献贡献热力图 -->
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Drop0827&theme=github-compact&hide_border=true&area=true">
+  <!-- 语言占比统计卡片 -->
+  <img width="800" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Drop0827&layout=compact&theme=react&hide_border=true&cache_seconds=1800" />
+</p>
+
+---
+
+### 🛠 技术栈 / Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,cs,java,html,css,js,ts,md,matlab,git,vscode,visualstudio&theme=light" />
+</p>
+
+---
+
+### 📅 活动贡献图 / Activity Graph
+
+<p align="center">
+  <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=Drop0827&theme=github-compact&hide_border=true&area=true">
 </p>
 
 ---
@@ -74,5 +54,5 @@
 
 <!-- 页面底部 -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&&section=footer&text=THE%20END!&fontSize=70&fontAlign=50&fontAlignY=70&desc=Hope%20your%20program%20is%20bug-free!&descAlign=50&descSize=20&descAlignY=40&animation=twinkling">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=footer&text=THE%20END!&fontSize=60&fontAlign=50&fontAlignY=70&desc=Hope%20your%20program%20is%20bug-free!&descAlign=50&descSize=20&descAlignY=40&animation=twinkling">
 </p>
